@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayekanlowa Taste Bite – ABILINCOLN ENTERPRISE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body.restaurant-theme {
+      background: #1a0902;
+    }
+    #food-rain-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .food-hero {
+      color: white;
+      text-align: center;
+      padding: 8rem 1rem 6rem;
+      position: relative;
+      z-index: 2;
+    }
+    .food-badge {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: white;
+      padding: 0.6rem 1.5rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 8px 20px rgba(249, 115, 22, 0.4);
+    }
+    .food-tagline {
+      font-style: italic;
+      color: #fdba74;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .btn-food {
+      background: #f97316;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.25s ease;
+    }
+    .btn-food:hover {
+      background: #ea580c;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(249, 115, 22, 0.4);
+    }
+    .menu-card {
+      background: white;
+      border-radius: 1.25rem;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border: 2px solid transparent;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .menu-card:hover {
+      transform: translateY(-8px);
+      border-color: #f97316;
+      box-shadow: 0 20px 35px rgba(249, 115, 22, 0.22);
+    }
+    .food-img-wrapper {
+      width: 100%;
+      height: 210px;
+      overflow: hidden;
+      background: #fed7aa;
+    }
+    .food-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .menu-card:hover .food-img-wrapper img {
+      transform: scale(1.08);
+    }
+    .menu-card-body {
+      padding: 1.75rem 1.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .menu-card p {
+      flex-grow: 1;
+      color: #4b5563;
+      margin-bottom: 1.5rem;
+    }
+    .location-box {
+      background: linear-gradient(135deg, #fff7ed, #ffedd5);
+      border: 2px solid #fdba74;
+      border-radius: 1.25rem;
+      padding: 2.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+  </style>
+</head>
+<body class="restaurant-theme">
+
+  <!-- Falling Food Raindrop Canvas -->
+  <canvas id="food-rain-bg"></canvas>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <div class="logo">
+        <div class="logo-circle" style="background: #f97316;">A</div>
+        <span style="font-weight:700; font-size:1.3rem;">ABILINCOLN <small style="color:#f97316;">FOOD</small></span>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Vehicle Services</a>
+        <a href="restaurant.html" style="color:#f97316; font-weight:700;">Restaurant</a>
+        <a href="about.html">About</a>
+        <a href="request.html">Order / Request</a>
+      </div>
+      <a href="https://wa.me/2347032623229?text=Hello%20Ayekanlowa%20Taste%20Bite%2C%20I%20want%20to%20place%20a%20food%20order" class="btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> Order Now
+      </a>
+    </div>
+  </nav>
+
+  <!-- Restaurant Hero -->
+  <header class="food-hero">
+    <div class="container">
+      <div class="food-badge" data-aos="fade-down">
+        <i class="fas fa-utensils"></i> ABILINCOLN ENTERPRISE • RESTAURANT DIVISION
+      </div>
+      <h1 data-aos="fade-up" data-aos-delay="100">AYEKANLOWA TASTE BITE</h1>
+      <div class="food-tagline" data-aos="fade-up" data-aos-delay="150">“...Good Food, Good Mood!”</div>
+      <p data-aos="fade-up" data-aos-delay="200">
+        Freshly prepared Nigerian delicacies, pastries, and chilled drinks in Ibadan. 
+        Eat Well, Live Well — order online or via WhatsApp/Call!
+      </p>
+      <div style="margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;" data-aos="zoom-in" data-aos-delay="300">
+        <a href="#menu" class="btn-food">
+          <i class="fas fa-book-open"></i> Explore Our Menu
+        </a>
+        <a href="https://wa.me/2347032623229?text=Hello%20Ayekanlowa%20Taste%20Bite%2C%20I%20would%20like%20to%20order%20food" class="btn-primary" style="color: #ea580c;" target="_blank">
+          <i class="fab fa-whatsapp"></i> WhatsApp: 0703 262 3229
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Our Menu Section -->
+  <section id="menu" class="section" style="background: rgba(255, 255, 255, 0.94);">
+    <div class="container">
+      <div class="text-center" style="max-width: 750px; margin: 0 auto 3.5rem;" data-aos="fade-up">
+        <h2 style="color: #1f2937;">Our Delicious Menu</h2>
+        <p style="font-size: 1.15rem; color: #4b5563;">
+          Click any meal below to place your order through our web page or connect directly with us on WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- 1. Jollof Rice -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1664993101841-036f189719b6?auto=format&fit=crop&w=600&q=80" alt="Jollof Rice and Chicken">
+          </div>
+          <div class="menu-card-body">
+            <h3>Jollof Rice</h3>
+            <p>Smoky, rich Nigerian party Jollof served with spicy chicken, beef, or fish.</p>
+            <a href="request.html?service=Food+Order+-+Jollof+Rice" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Jollof Rice
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Fried Rice -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80" alt="Fried Rice">
+          </div>
+          <div class="menu-card-body">
+            <h3>Fried Rice</h3>
+            <p>Flavorful golden fried rice loaded with fresh veggies, liver, and seasoned protein.</p>
+            <a href="request.html?service=Food+Order+-+Fried+Rice" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Fried Rice
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. White Rice & Stew -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="White Rice and Stew">
+          </div>
+          <div class="menu-card-body">
+            <h3>Rice & Assorted Stew</h3>
+            <p>Steamed white rice paired with rich peppered stew and assorted meats.</p>
+            <a href="request.html?service=Food+Order+-+White+Rice" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Rice
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. Pounded Yam & Efo Riro -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Pounded Yam and Vegetable Soup">
+          </div>
+          <div class="menu-card-body">
+            <h3>Pounded Yam & Efo Riro</h3>
+            <p>Smooth, stretchy pounded yam served with rich, leafy vegetable Efo Riro soup.</p>
+            <a href="request.html?service=Food+Order+-+Pounded+Yam+%26+Efo+Riro" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Swallow & Soup
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. Beans & Moi-Moi -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Beans and Moi-Moi">
+          </div>
+          <div class="menu-card-body">
+            <h3>Beans & Moi-Moi</h3>
+            <p>Soft, tasty honey beans and freshly steamed savory Moi-Moi.</p>
+            <a href="request.html?service=Food+Order+-+Beans+%26+Moi-Moi" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Beans / Moi-Moi
+            </a>
+          </div>
+        </div>
+
+        <!-- 6. Noodles -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80" alt="Stir-Fry Noodles">
+          </div>
+          <div class="menu-card-body">
+            <h3>Stir-Fry Noodles</h3>
+            <p>Hot, spicy garnished noodles cooked with vegetables, egg, or chicken.</p>
+            <a href="request.html?service=Food+Order+-+Noodles" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Noodles
+            </a>
+          </div>
+        </div>
+
+        <!-- 7. Samosa & Small Chops -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" alt="Samosa and Snacks">
+          </div>
+          <div class="menu-card-body">
+            <h3>Samosa & Snacks</h3>
+            <p>Crispy golden samosas, puff-puff, meat pies, and hot finger foods.</p>
+            <a href="request.html?service=Food+Order+-+Samosa+%26+Snacks" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Snacks
+            </a>
+          </div>
+        </div>
+
+        <!-- 8. Cake & Pastries -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake and Pastries">
+          </div>
+          <div class="menu-card-body">
+            <h3>Cake & Pastries</h3>
+            <p>Freshly baked celebration cakes, bread rolls, and sweet pastries.</p>
+            <a href="request.html?service=Food+Order+-+Cake+%26+Pastries" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Order Pastries
+            </a>
+          </div>
+        </div>
+
+        <!-- 9. Drinks & Custom Orders -->
+        <div class="menu-card" data-aos="fade-up" data-aos-delay="450">
+          <div class="food-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="Fresh Fruit Drinks and Smoothies">
+          </div>
+          <div class="menu-card-body">
+            <h3>Drinks & Custom Platters</h3>
+            <p>Chilled fruit juices, smoothies, soft drinks, and bulk event catering.</p>
+            <a href="request.html?service=Food+Order+-+Drinks+%26+Custom+Order" class="btn-food" style="justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> Place Custom Order
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location & Direct Call/WhatsApp Box -->
+      <div style="margin-top: 5rem;" data-aos="zoom-in">
+        <div class="location-box">
+          <h3 style="color: #9a3412; margin-bottom: 1rem;">
+            <i class="fas fa-map-marker-alt" style="color: #ea580c;"></i> Visit or Order From Us
+          </h3>
+          <p style="font-size: 1.15rem; font-weight: 600; color: #1f2937; margin-bottom: 1rem;">
+            LOCATION: MOLARERE JUNCTION, BEHIND CARWASH, MONIYA, IBADAN
+          </p>
+          <p style="color: #4b5563; margin-bottom: 2rem;">
+            Place your order through Calls / WhatsApp or submit a request directly through our web page!
+          </p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+            <a href="https://wa.me/2347032623229?text=Hello%20Ayekanlowa%20Taste%20Bite%2C%20I%20want%20to%20place%20an%20order" class="btn-whatsapp" target="_blank" style="padding: 0.9rem 1.8rem;">
+              <i class="fab fa-whatsapp"></i> WhatsApp: 0703 262 3229
+            </a>
+            <a href="https://wa.me/2347030189277?text=Hello%20Ayekanlowa%20Taste%20Bite%2C%20I%20want%20to%20place%20an%20order" class="btn-whatsapp" target="_blank" style="padding: 0.9rem 1.8rem; background: #15803d;">
+              <i class="fab fa-whatsapp"></i> WhatsApp / Call: 0703 018 9277
+            </a>
+            <a href="request.html?service=Food+Order+-+Ayekanlowa+Taste+Bite" class="btn-food" style="padding: 0.9rem 1.8rem;">
+              <i class="fas fa-laptop"></i> Order on Web Page
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 ABILINCOLN ENTERPRISE • AYEKANLOWA TASTE BITE • Eat Well, Live Well...</p>
+      <p style="margin-top: 0.8rem; font-size: 0.95rem;">
+        Molarere Junction, Behind Carwash, Moniya, Ibadan • 07032623229 | 07030189277
+      </p>
+      <p style="margin-top: 1rem; font-size: 0.95rem;">
+        <a href="index.html">Home</a> • <a href="services.html">Vehicle Documents</a> • <a href="restaurant.html">Restaurant</a> • <a href="request.html">Order / Request</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2347032623229?text=Hello%20Ayekanlowa%20Taste%20Bite%2C%20I%20want%20to%20order" class="floating-whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

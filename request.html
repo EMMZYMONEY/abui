@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit Request or Food Order – ABILINCOLN ENTERPRISES</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .form-note {
+      background: #f0fdf4;
+      border-left: 4px solid #16a34a;
+      padding: 1.2rem 1.5rem;
+      border-radius: 0.5rem;
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+      color: #166534;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <div class="logo">
+        <div class="logo-circle">A</div>
+        <span style="font-weight:700; font-size:1.4rem;">ABILINCOLN</span>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Vehicle Services</a>
+        <a href="restaurant.html" style="color:#ea580c; font-weight:600;">Ayekanlowa Food</a>
+        <a href="about.html">About</a>
+        <a href="request.html">Request</a>
+      </div>
+      <a href="https://wa.me/2347032623229?text=Hello%20ABILINCOLN%20ENTERPRISES" class="btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </nav>
+
+  <!-- Request / Order Form Section -->
+  <section class="section" style="background: #ffffff;">
+    <div class="container">
+      <div class="text-center" style="max-width: 700px; margin: 0 auto 3.5rem;">
+        <h2 style="margin-bottom: 1rem;">Submit Service Request or Food Order</h2>
+        <p style="font-size: 1.15rem; color: #4b5563;">
+          Fill in your details below. Submitting sends your request/order to our email and opens WhatsApp immediately.
+        </p>
+      </div>
+
+      <div class="form-container">
+        <form id="service-form">
+          <div class="grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div>
+              <label for="name">Full Name <span style="color:#ef4444;">*</span></label>
+              <input type="text" id="name" placeholder="Your full name" required>
+            </div>
+            <div>
+              <label for="phone">Phone Number (WhatsApp) <span style="color:#ef4444;">*</span></label>
+              <input type="tel" id="phone" placeholder="+234 80x xxx xxxx" value="+234" required>
+            </div>
+          </div>
+
+          <div>
+            <label for="email">Email Address <span style="color:#ef4444;">*</span></label>
+            <input type="email" id="email" placeholder="yourname@example.com" required>
+          </div>
+
+          <div>
+            <label for="service">Select Service or Food Order <span style="color:#ef4444;">*</span></label>
+            <select id="service" required>
+              <option value="">-- Choose a Vehicle Service or Meal --</option>
+              <optgroup label="🚘 Vehicle Document Services">
+                <option value="Vehicle Documents Processing">Vehicle Documents Processing</option>
+                <option value="Fancy Plate Number">Fancy Plate Number</option>
+                <option value="Dealer Number">Dealer Number</option>
+                <option value="Driver Licence">Driver Licence</option>
+                <option value="International Driver’s Licence">International Driver’s Licence</option>
+                <option value="Plate Number Replacement">Plate Number Replacement</option>
+                <option value="Tinted Permit">Tinted Permit</option>
+                <option value="ECMR">ECMR</option>
+              </optgroup>
+              <optgroup label="🍛 Ayekanlowa Taste Bite (Restaurant)">
+                <option value="Food Order - Ayekanlowa Taste Bite">General Food Order</option>
+                <option value="Food Order - Jollof Rice">Jollof Rice</option>
+                <option value="Food Order - Fried Rice">Fried Rice</option>
+                <option value="Food Order - White Rice">White Rice & Stew</option>
+                <option value="Food Order - Pounded Yam & Efo Riro">Pounded Yam & Efo Riro</option>
+                <option value="Food Order - Beans & Moi-Moi">Beans & Moi-Moi</option>
+                <option value="Food Order - Noodles">Stir-Fry Noodles</option>
+                <option value="Food Order - Samosa & Snacks">Samosa & Snacks</option>
+                <option value="Food Order - Cake & Pastries">Cake & Pastries</option>
+                <option value="Food Order - Drinks & Custom Order">Drinks & Custom Platter</option>
+              </optgroup>
+              <option value="Other">Other (specify in details below)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message">Additional Details / Delivery Address / Portions</label>
+            <textarea id="message" rows="5" placeholder="For food orders: state number of plates, protein choice, and delivery address in Ibadan. For vehicle papers: state vehicle type or plate details..."></textarea>
+          </div>
+
+          <div class="form-note">
+            <strong>Note:</strong> Clicking below sends your details to <strong>ajibodeemma386@gmail.com</strong> and opens WhatsApp (<strong>07032623229</strong>) to confirm your order immediately.
+          </div>
+
+          <button type="submit" class="btn-submit" style="display: flex; align-items: center; justify-content: center; gap: 0.8rem;">
+            <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i> Go to WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 ABILINCOLN ENTERPRISES • +234 703 262 3229 | +234 703 018 9277</p>
+      <p style="margin-top: 1rem; font-size: 0.95rem;">
+        <a href="index.html">Home</a> • <a href="services.html">Vehicle Services</a> • <a href="restaurant.html">Ayekanlowa Food</a> • <a href="about.html">About</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2347032623229?text=Hello%20from%20the%20request%20page" class="floating-whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const serviceParam = params.get('service');
+      if (serviceParam) {
+        const serviceSelect = document.getElementById('service');
+        if (serviceSelect) {
+          serviceSelect.value = serviceParam;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
